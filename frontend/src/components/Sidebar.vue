@@ -45,7 +45,7 @@
 									route.current
 										? 'text-gray-800'
 										: 'text-gray-700 group-hover:text-gray-700',
-									'rg:mr-3 rg:h-4 rg:w-4 mr-0 h-5 w-5 flex-shrink-0',
+									'rg:me-3 rg:h-4 rg:w-4 me-0 h-5 w-5 flex-shrink-0',
 								]"
 							/>
 
@@ -114,7 +114,7 @@
 				>
 					<template v-slot="{ open }">
 						<button
-							class="flex w-full items-center space-x-2 rounded p-1 text-left text-base font-medium"
+							class="flex w-full items-center space-x-2 rounded p-1 text-start text-base font-medium"
 							:class="open ? 'bg-gray-300' : 'hover:bg-gray-200'"
 						>
 							<Avatar
@@ -123,7 +123,7 @@
 								:image="session.user.user_image"
 							/>
 							<span
-								class="rg:inline ml-2 hidden overflow-hidden text-ellipsis whitespace-nowrap"
+								class="rg:inline ms-2 hidden overflow-hidden text-ellipsis whitespace-nowrap"
 							>
 								{{ session.user.full_name }}
 							</span>

@@ -10,7 +10,7 @@
 					<input
 						ref="searchInput"
 						v-model="searchTerm"
-						class="ml-2 flex h-12 w-full items-center rounded-t-md px-4 focus:outline-none"
+						class="ms-2 flex h-12 w-full items-center rounded-t-md px-4 focus:outline-none"
 						placeholder="Search..."
 					/>
 				</div>
@@ -35,7 +35,7 @@
 							/>
 							<div class="flex items-baseline">
 								<span>{{ command.title }}</span>
-								<span class="ml-2 text-sm text-gray-600">
+								<span class="ms-2 text-sm text-gray-600">
 									{{ command.description }}
 								</span>
 							</div>

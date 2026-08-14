@@ -24,7 +24,7 @@
 					<div
 						class="flex flex-shrink-0 items-center justify-between border-b px-4 py-3 text-sm text-gray-600"
 					>
-						<p class="mr-4">
+						<p class="me-4">
 							<Input type="checkbox" class="rounded border-gray-300" />
 						</p>
 						<p class="flex-1 flex-shrink-0">Team Name</p>
@@ -47,7 +47,7 @@
 							<div
 								class="flex h-11 cursor-pointer items-center rounded px-4 hover:bg-gray-50"
 							>
-								<p class="mr-4">
+								<p class="me-4">
 									<Input type="checkbox" class="rounded border-gray-300" />
 								</p>
 								<p

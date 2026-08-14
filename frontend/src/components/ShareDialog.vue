@@ -60,7 +60,7 @@
 									:key="team.name"
 								>
 									<Avatar :label="team.team_name" />
-									<div class="ml-2 flex flex-col">
+									<div class="ms-2 flex flex-col">
 										<span>{{ team.team_name }}</span>
 										<span class="text-gray-500"
 											>{{ team.members_count }} members</span
@@ -68,7 +68,7 @@
 									</div>
 									<Button
 										icon="x"
-										class="ml-auto"
+										class="ms-auto"
 										variant="minimal"
 										@click="handleAccessRevoke(team.name)"
 									></Button>

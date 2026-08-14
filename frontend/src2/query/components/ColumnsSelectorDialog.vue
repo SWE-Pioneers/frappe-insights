@@ -92,7 +92,7 @@ function confirmSelection() {
 							<span class="flex-1 text-gray-500">{{ __('Add column') }}</span>
 							<template #suffix>
 								<ChevronDown
-									class="ml-auto h-4 w-4 text-gray-500"
+									class="ms-auto h-4 w-4 text-gray-500"
 									stroke-width="1.5"
 								/>
 							</template>

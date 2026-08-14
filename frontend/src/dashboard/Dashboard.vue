@@ -128,7 +128,7 @@ const debouncedUpdateTitle = debounce((value) => dashboard.updateTitle(value), 5
 							icon="arrow-left"
 							@click="dashboard.currentItem = undefined"
 						></Button>
-						<div class="ml-2 text-gray-800">Back</div>
+						<div class="ms-2 text-gray-800">Back</div>
 					</div>
 
 					<Input
@@ -168,7 +168,7 @@ const debouncedUpdateTitle = debounce((value) => dashboard.updateTitle(value), 5
 						<Button
 							iconLeft="trash"
 							variant="outline"
-							class="ml-auto text-red-500"
+							class="ms-auto text-red-500"
 							@click="dashboard.removeItem(dashboard.currentItem)"
 						>
 							Delete Widget

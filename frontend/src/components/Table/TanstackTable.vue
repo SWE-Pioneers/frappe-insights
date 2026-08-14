@@ -135,7 +135,7 @@ const showPagination = computed(
 											: ''
 									}}
 								</span>
-								<div v-if="$slots.columnActions" class="ml-4">
+								<div v-if="$slots.columnActions" class="ms-4">
 									<slot
 										name="columnActions"
 										:column="header.column.columnDef"
@@ -166,7 +166,7 @@ const showPagination = computed(
 							:key="cell.id"
 							class="truncate border-b border-r py-2 px-3"
 							:class="[
-								cell.column.columnDef.isNumber ? 'tnum text-right' : '',
+								cell.column.columnDef.isNumber ? 'tnum text-end' : '',
 								cell.column.columnDef.id !== 'index' ? 'min-w-[6rem] ' : '',
 							]"
 						>
@@ -187,8 +187,8 @@ const showPagination = computed(
 							v-for="header in footerGroup.headers"
 							:key="header.id"
 							:colSpan="header.colSpan"
-							class="truncate border-y border-r py-2 px-3 text-left font-medium first:pl-4 last:pr-2"
-							:class="[header.column.columnDef.isNumber ? 'tnum text-right' : '']"
+							class="truncate border-y border-r py-2 px-3 text-start font-medium first:ps-4 last:pe-2"
+							:class="[header.column.columnDef.isNumber ? 'tnum text-end' : '']"
 						>
 							<FlexRender
 								v-if="!header.isPlaceholder"

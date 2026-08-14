@@ -69,7 +69,7 @@ function onTableLinkClick(table) {
 		<div class="space-y-2">
 			<div
 				v-if="assistedQuery.table.table"
-				class="group relative flex h-8 cursor-pointer items-center justify-between overflow-hidden rounded border border-gray-300 bg-white px-2 pl-2.5 hover:shadow"
+				class="group relative flex h-8 cursor-pointer items-center justify-between overflow-hidden rounded border border-gray-300 bg-white px-2 ps-2.5 hover:shadow"
 			>
 				<div class="absolute left-0 h-full w-1 flex-shrink-0 bg-orange-500"></div>
 				<div class="flex flex-1 items-center gap-1 overflow-hidden">
@@ -87,7 +87,7 @@ function onTableLinkClick(table) {
 						/>
 					</div>
 				</div>
-				<div class="ml-2 flex items-center space-x-2">
+				<div class="ms-2 flex items-center space-x-2">
 					<X
 						class="invisible h-4 w-4 text-gray-600 transition-all hover:text-gray-800 group-hover:visible"
 						@click="assistedQuery.resetMainTable()"
@@ -98,7 +98,7 @@ function onTableLinkClick(table) {
 				ref="joinRefs"
 				v-for="(join, idx) in joins"
 				:key="join.right_table.table"
-				class="group relative flex h-8 cursor-pointer items-center justify-between overflow-hidden rounded border border-gray-300 bg-white px-2 pl-2.5 hover:shadow"
+				class="group relative flex h-8 cursor-pointer items-center justify-between overflow-hidden rounded border border-gray-300 bg-white px-2 ps-2.5 hover:shadow"
 				:class="
 					idx === activeJoinIdx
 						? 'border-gray-500 bg-white shadow-sm ring-1 ring-gray-400'

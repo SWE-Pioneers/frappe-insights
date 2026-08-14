@@ -157,7 +157,7 @@ function onNodeClick(_evt: MouseEvent, node: any) {
 					{{ visibleNodes.length }} {{ __('nodes') }}, {{ visibleEdges.length }}
 					{{ __('edges') }}
 				</span>
-				<div class="ml-auto">
+				<div class="ms-auto">
 					<FormControl
 						v-model="searchQuery"
 						:placeholder="__('Search nodes\u2026')"
@@ -229,7 +229,7 @@ function onNodeClick(_evt: MouseEvent, node: any) {
 									data.label
 								}}</span>
 							</div>
-							<span class="truncate pl-5 text-xs text-blue-500">{{
+							<span class="truncate ps-5 text-xs text-blue-500">{{
 								data.data_source
 							}}</span>
 						</div>

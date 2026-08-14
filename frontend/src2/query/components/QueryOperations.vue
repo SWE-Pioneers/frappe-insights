@@ -274,7 +274,7 @@ const CustomOperationInfo = (props: any) => {
 			</div>
 			<div></div>
 		</div>
-		<div class="relative ml-3 flex flex-col-reverse gap-3 border-l border-gray-300 text-sm">
+		<div class="relative ms-3 flex flex-col-reverse gap-3 border-l border-gray-300 text-sm">
 			<template v-for="(op, idx) in operations" :key="idx">
 				<div
 					class="group relative flex cursor-pointer select-none items-start gap-2"
@@ -283,7 +283,7 @@ const CustomOperationInfo = (props: any) => {
 					@dblclick="query.setActiveEditIndex(idx)"
 				>
 					<div
-						class="-ml-[14px] h-fit flex-shrink-0 rounded border border-gray-400 bg-white p-1"
+						class="-ms-[14px] h-fit flex-shrink-0 rounded border border-gray-400 bg-white p-1"
 					>
 						<component
 							:is="op.meta.icon"

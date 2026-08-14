@@ -89,7 +89,7 @@ const updateColor = debounce((color: string, idx: number) => {
 						</template>
 					</DraggableList>
 					<button
-						class="mt-1.5 text-left text-xs text-gray-600 hover:underline"
+						class="mt-1.5 text-start text-xs text-gray-600 hover:underline"
 						@click="addSeries"
 					>
 						+ Add series

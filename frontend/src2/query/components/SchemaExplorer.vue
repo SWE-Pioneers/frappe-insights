@@ -147,13 +147,13 @@ const filteredSchema = computed(() => {
 					</div>
 					<div
 						v-if="expandedTables.has(tableName)"
-						class="ml-3 flex flex-col gap-0.5 py-0.5"
+						class="ms-3 flex flex-col gap-0.5 py-0.5"
 					>
 						<button
 							v-for="column in tableData.columns"
 							:key="column.label"
 							@click="insertColumnName(column.label)"
-							class="flex w-full items-center gap-1.5 rounded py-1.5 pl-2 text-left text-gray-600 hover:bg-gray-50"
+							class="flex w-full items-center gap-1.5 rounded py-1.5 ps-2 text-start text-gray-600 hover:bg-gray-50"
 							:title="`${column.label} (${column.detail || column.type})`"
 						>
 							<component
@@ -161,7 +161,7 @@ const filteredSchema = computed(() => {
 								class="h-4 w-4 flex-shrink-0 text-gray-600"
 							/>
 							<span class="truncate text-gray-700">{{ column.label }}</span>
-							<span class="ml-auto flex-shrink-0 pr-1 text-xs text-gray-500">{{
+							<span class="ms-auto flex-shrink-0 pe-1 text-xs text-gray-500">{{
 								column.detail || column.type
 							}}</span>
 						</button>

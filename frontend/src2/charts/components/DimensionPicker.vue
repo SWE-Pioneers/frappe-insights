@@ -81,7 +81,7 @@ function selectDimension(option?: DimensionOption) {
 							</span>
 							<template #suffix>
 								<ChevronDown
-									class="ml-auto h-4 w-4 text-gray-700"
+									class="ms-auto h-4 w-4 text-gray-700"
 									stroke-width="1.5"
 								/>
 							</template>

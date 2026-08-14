@@ -9,7 +9,7 @@
 				@click="selectItem(index)"
 				@mouseenter="selectedIndex = index"
 			>
-				<component :is="item.icon || 'Minus'" class="mr-2 h-4 w-4 text-gray-600" />
+				<component :is="item.icon || 'Minus'" class="me-2 h-4 w-4 text-gray-600" />
 				{{ item.title }}
 			</button>
 		</template>

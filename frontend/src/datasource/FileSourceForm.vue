@@ -163,7 +163,7 @@ function reset() {
 			class="mt-2 flex max-h-[15rem] flex-col overflow-hidden text-base"
 		>
 			<div
-				class="sticky right-0 top-0 z-10 flex h-8 w-full cursor-pointer items-center space-x-8 pr-8 pb-1 text-xs uppercase text-gray-600"
+				class="sticky right-0 top-0 z-10 flex h-8 w-full cursor-pointer items-center space-x-8 pe-8 pb-1 text-xs uppercase text-gray-600"
 			>
 				<span class="flex-1"> CSV Column </span>
 				<span class="flex-1"> Column Name </span>
@@ -194,7 +194,7 @@ function reset() {
 								@change="(type) => (column.type = type)"
 							/>
 							<Button
-								class="!ml-0"
+								class="!ms-0"
 								icon="x"
 								variant="minimal"
 								@click="removeColumn(column.column)"
@@ -217,7 +217,7 @@ function reset() {
 		</div>
 	</div>
 	<div class="mt-4 flex justify-between pt-2">
-		<div class="ml-auto flex items-center space-x-2">
+		<div class="ms-auto flex items-center space-x-2">
 			<Button
 				variant="solid"
 				@click="submit"

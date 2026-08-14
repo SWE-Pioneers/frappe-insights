@@ -87,7 +87,7 @@ function showDeletePrompt() {
 				]"
 				@click="handleSidebarItemClick(item)"
 			>
-				<FeatherIcon :name="item.icon" :class="['mr-3 h-4 w-4 flex-shrink-0']" />
+				<FeatherIcon :name="item.icon" :class="['me-3 h-4 w-4 flex-shrink-0']" />
 				{{ item.label }}
 			</div>
 		</nav>

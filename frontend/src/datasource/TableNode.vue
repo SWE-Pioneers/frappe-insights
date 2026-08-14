@@ -109,7 +109,7 @@ function getTopOffset(idx) {
 			>
 				<component
 					:is="fieldtypesToIcon[column.type]"
-					class="mr-2 h-4 w-4 text-gray-500"
+					class="me-2 h-4 w-4 text-gray-500"
 				></component>
 				<span class="truncate">{{ column.label }}</span>
 				<Handle

@@ -15,7 +15,7 @@ const searchQuery = ref('')
 const TitleWithIcon = (props) => (
 	<div class="flex items-center">
 		<FeatherIcon name="folder" class="h-4 w-4 text-gray-600" />
-		<span class="ml-3">{props.row.title}</span>
+		<span class="ms-3">{props.row.title}</span>
 	</div>
 )
 

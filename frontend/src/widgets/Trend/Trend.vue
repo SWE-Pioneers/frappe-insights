@@ -96,7 +96,7 @@ const trendLineOptions = computed(() => {
 					{{ options.title }}
 				</div>
 				<Badge :theme="delta >= 0 ? 'green' : 'red'" size="md">
-					<span class="-mr-1">
+					<span class="-me-1">
 						{{ delta >= 0 ? '+' : '-' }}
 					</span>
 					<span class="tnum"> {{ formatNumber(Math.abs(percentDelta), 2) }}% </span>

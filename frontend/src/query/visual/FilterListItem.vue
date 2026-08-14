@@ -22,7 +22,7 @@ function isValidFilter(filter) {
 
 <template>
 	<div
-		class="group relative flex h-8 w-full cursor-pointer items-center justify-between overflow-hidden rounded border border-gray-300 bg-white px-2 pl-2.5 hover:shadow"
+		class="group relative flex h-8 w-full cursor-pointer items-center justify-between overflow-hidden rounded border border-gray-300 bg-white px-2 ps-2.5 hover:shadow"
 		:class="isActive ? 'border-gray-500 bg-white shadow-sm ring-1 ring-gray-400' : ''"
 		@click.prevent.stop="$emit('edit')"
 	>

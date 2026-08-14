@@ -15,7 +15,7 @@ const props = defineProps({
 
 <template>
 	<div class="flex items-center gap-2">
-		<div class="tnum flex-1 flex-shrink-0 text-right">
+		<div class="tnum flex-1 flex-shrink-0 text-end">
 			{{ prefix }}{{ formatNumber(value, decimals) }}{{ suffix }}
 		</div>
 		<div

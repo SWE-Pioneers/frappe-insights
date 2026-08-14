@@ -26,7 +26,7 @@ const hideChart = ref(false)
 
 <template>
 	<div class="relative flex h-full w-full flex-row-reverse overflow-hidden">
-		<div class="flex h-full w-full flex-col overflow-hidden p-4 pt-0 pr-0" v-auto-animate>
+		<div class="flex h-full w-full flex-col overflow-hidden p-4 pt-0 pe-0" v-auto-animate>
 			<div
 				v-if="!hideChart"
 				class="flex h-[60%] !max-h-[60%] flex-shrink-0 flex-col overflow-hidden pt-4"

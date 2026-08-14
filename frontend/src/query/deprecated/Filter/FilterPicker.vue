@@ -1,6 +1,6 @@
 <template>
 	<div class="flex w-full flex-shrink-0 items-center bg-white pb-2">
-		<Button icon="chevron-left" class="mr-2" @click="$emit('close')"> </Button>
+		<Button icon="chevron-left" class="me-2" @click="$emit('close')"> </Button>
 		<div class="text-sm tracking-wide text-gray-700">{{ editing ? 'EDIT' : 'ADD' }} FILTER</div>
 	</div>
 	<div class="flex flex-1 flex-col space-y-3 overflow-y-scroll">

@@ -19,8 +19,8 @@ const filteredDashboards = computed(() => {
 	<div>
 		<div class="flex items-center">
 			<div class="text-xl font-medium text-gray-700">{{ title }}</div>
-			<Badge variant="outline" :label="String(dashboards.length)" class="ml-2" />
-			<div v-if="enableSearch" class="ml-auto flex items-center">
+			<Badge variant="outline" :label="String(dashboards.length)" class="ms-2" />
+			<div v-if="enableSearch" class="ms-auto flex items-center">
 				<Input
 					ref="searchInput"
 					v-model="searchTerm"

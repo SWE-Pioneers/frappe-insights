@@ -136,7 +136,7 @@ function onColumnSort(e) {
 					<template #body>
 						<div
 							v-if="showSimpleColumnEditor && activeColumnIdx === idx"
-							class="ml-2 w-[20rem] rounded-lg border border-gray-100 bg-white text-base shadow-xl"
+							class="ms-2 w-[20rem] rounded-lg border border-gray-100 bg-white text-base shadow-xl"
 						>
 							<SimpleColumnEditor
 								:column="column"

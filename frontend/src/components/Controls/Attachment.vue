@@ -15,7 +15,7 @@
 
 		<!-- Upload Button -->
 		<Button v-if="!file?.name" @click="upload" :loading="uploading">
-			<FeatherIcon name="upload" class="mr-1 inline-block h-3 w-3" />
+			<FeatherIcon name="upload" class="me-1 inline-block h-3 w-3" />
 			{{ placeholder || 'Upload a file' }}
 		</Button>
 

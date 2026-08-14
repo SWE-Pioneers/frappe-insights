@@ -94,7 +94,7 @@ function toggleTable(table) {
 	<Dialog v-model="show" :options="{ title: 'Browse Data Sources' }">
 		<template #body-content>
 			<div
-				class="-ml-2 h-[32rem] w-full overflow-y-auto overflow-x-hidden overflow-y-hidden pl-2"
+				class="-ms-2 h-[32rem] w-full overflow-y-auto overflow-x-hidden overflow-y-hidden ps-2"
 			>
 				<div class="flex flex-col gap-1">
 					<div
@@ -103,7 +103,7 @@ function toggleTable(table) {
 						class="flex cursor-pointer flex-col space-x-4"
 					>
 						<div
-							class="-ml-1 flex flex-1 cursor-pointer items-center gap-2 rounded py-1 pl-1 transition-colors hover:bg-gray-100"
+							class="-ms-1 flex flex-1 cursor-pointer items-center gap-2 rounded py-1 ps-1 transition-colors hover:bg-gray-100"
 							:class="
 								currentDataSource?.name == dataSource.name && !currentTable
 									? 'bg-gray-100'
@@ -128,9 +128,9 @@ function toggleTable(table) {
 							v-if="currentDataSource?.name == dataSource.name"
 							class="mt-1 flex flex-col gap-1"
 						>
-							<div v-for="table in currentTables" :key="table.name" class="pl-2">
+							<div v-for="table in currentTables" :key="table.name" class="ps-2">
 								<div
-									class="-ml-1 flex flex-1 cursor-pointer items-center gap-2 rounded py-1 pl-1 transition-colors hover:bg-gray-100"
+									class="-ms-1 flex flex-1 cursor-pointer items-center gap-2 rounded py-1 ps-1 transition-colors hover:bg-gray-100"
 									:class="currentTable?.name == table.name ? 'bg-gray-100' : ''"
 									@click="toggleTable(table)"
 								>
@@ -147,7 +147,7 @@ function toggleTable(table) {
 								</div>
 								<div
 									v-if="currentTable?.name == table.name"
-									class="mt-1 ml-4 mb-1 flex items-center justify-center"
+									class="mt-1 ms-4 mb-1 flex items-center justify-center"
 								>
 									<LoadingIndicator
 										v-if="fetchingColumns"
@@ -155,7 +155,7 @@ function toggleTable(table) {
 									/>
 									<div v-else class="w-full space-y-2">
 										<div v-for="column in currentColumns" :key="column.column">
-											<div class="flex items-center space-x-2 pl-2">
+											<div class="flex items-center space-x-2 ps-2">
 												<FeatherIcon
 													name="type"
 													class="h-4 w-4 text-gray-600"

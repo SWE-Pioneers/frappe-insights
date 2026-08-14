@@ -5,7 +5,7 @@
 			class="flex h-5 flex-shrink-0 items-center space-x-1 font-light text-gray-800"
 		>
 			<li class="flex items-center">
-				<router-link to="/" class="mr-1">
+				<router-link to="/" class="me-1">
 					<HomeIcon class="h-4 w-4" />
 				</router-link>
 				<FeatherIcon
@@ -18,7 +18,7 @@
 				<div class="flex items-center">
 					<router-link
 						:to="idx === items.length - 1 ? '#' : page.href"
-						class="mr-1 hover:underline"
+						class="me-1 hover:underline"
 						:class="{
 							'cursor-default  hover:no-underline': idx === items.length - 1,
 						}"

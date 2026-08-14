@@ -70,14 +70,14 @@ function changeDataSource(sourceName) {
 </script>
 
 <template>
-	<div class="flex items-center justify-between rounded-t-lg p-1 pl-3 text-base">
+	<div class="flex items-center justify-between rounded-t-lg p-1 ps-3 text-base">
 		<div class="flex items-center font-mono text-sm">
-			<div v-if="state.query.doc.is_stored" class="mr-1">
+			<div v-if="state.query.doc.is_stored" class="me-1">
 				<ComponentIcon class="h-3 w-3 text-gray-600" fill="currentColor" />
 			</div>
 			<ResizeableInput
 				v-model="state.query.doc.title"
-				class="-ml-2 cursor-text"
+				class="-ms-2 cursor-text"
 				@update:model-value="debouncedUpdateTitle"
 			></ResizeableInput>
 			<p class="text-gray-600">({{ state.query.doc.name }})</p>

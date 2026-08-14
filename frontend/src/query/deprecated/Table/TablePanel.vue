@@ -34,13 +34,13 @@
 					class="flex h-10 w-full cursor-pointer items-center border-b text-sm last:border-0 hover:bg-gray-50"
 					@click.prevent.stop="selectedTable = table"
 				>
-					<FeatherIcon name="layout" class="mr-2 h-[14px] w-[14px]" />
+					<FeatherIcon name="layout" class="me-2 h-[14px] w-[14px]" />
 					<span
 						class="overflow-hidden text-ellipsis whitespace-nowrap text-base font-medium"
 					>
 						{{ table.label }}
 					</span>
-					<span v-if="table.join" class="ml-2 text-gray-700">
+					<span v-if="table.join" class="ms-2 text-gray-700">
 						<JoinLeftIcon v-if="table.join.type.value == 'left'" />
 						<JoinRightIcon v-if="table.join.type.value == 'right'" />
 						<JoinInnerIcon v-if="table.join.type.value == 'inner'" />
@@ -48,12 +48,12 @@
 					</span>
 					<span
 						v-if="table.join"
-						class="ml-2 overflow-hidden text-ellipsis whitespace-nowrap text-base font-medium"
+						class="ms-2 overflow-hidden text-ellipsis whitespace-nowrap text-base font-medium"
 					>
 						{{ table.join.with.label }}
 					</span>
 					<span
-						class="ml-auto mr-1 overflow-hidden text-ellipsis whitespace-nowrap text-gray-700"
+						class="ms-auto me-1 overflow-hidden text-ellipsis whitespace-nowrap text-gray-700"
 					>
 						{{ query.doc.data_source }}
 					</span>

@@ -49,7 +49,7 @@ export function getFormattedCell(cell) {
 	}
 	const isNumber = typeof cell == 'number'
 	const cellValue = isNumber ? formatNumber(cell) : ellipsis(cell, 100)
-	return h('div', { class: isNumber ? 'text-right tnum' : '' }, cellValue)
+	return h('div', { class: isNumber ? 'text-end tnum' : '' }, cellValue)
 }
 
 export function getCellComponent(cell, column) {
@@ -90,7 +90,7 @@ export function getCellComponent(cell, column) {
 	const isNumber = typeof value == 'number'
 	return h(
 		'div',
-		{ class: isNumber ? 'text-right tnum' : '' },
+		{ class: isNumber ? 'text-end tnum' : '' },
 		isNumber ? formatNumber(value) : value
 	)
 }

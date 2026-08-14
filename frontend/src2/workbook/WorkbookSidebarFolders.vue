@@ -299,7 +299,7 @@ function allowDrop(event: DragEvent) {
 				>
 					<router-link
 						:to="route(row)"
-						class="flex h-7.5 items-center justify-between rounded pl-1.5 text-sm"
+						class="flex h-7.5 items-center justify-between rounded ps-1.5 text-sm"
 					>
 						<div class="flex gap-1.5 overflow-hidden">
 							<div class="flex-shrink-0">
@@ -380,7 +380,7 @@ function allowDrop(event: DragEvent) {
 
 				<div
 					v-if="isFolderExpanded(folder.name) && folderItems[folder.name]"
-					class="ml-3 rounded"
+					class="ms-3 rounded"
 					@dragenter="onDragEnterFolder($event, folder)"
 					@dragleave="onDragLeaveFolder"
 					@drop="onDropFolder($event, folder)"
@@ -411,7 +411,7 @@ function allowDrop(event: DragEvent) {
 						>
 							<router-link
 								:to="route(row)"
-								class="flex h-7.5 items-center justify-between rounded pl-1.5 text-sm"
+								class="flex h-7.5 items-center justify-between rounded ps-1.5 text-sm"
 							>
 								<div class="flex gap-1.5 overflow-hidden">
 									<div class="flex-shrink-0">
