@@ -111,7 +111,7 @@ function confirmSelections() {
 								/>
 							</div>
 							<button
-								class="mt-1.5 text-left text-xs text-gray-600 hover:underline"
+								class="mt-1.5 text-start text-xs text-gray-600 hover:underline"
 								@click="addDimension"
 							>
 								+ Add
@@ -129,7 +129,7 @@ function confirmSelections() {
 								/>
 							</div>
 							<button
-								class="mt-1.5 text-left text-xs text-gray-600 hover:underline"
+								class="mt-1.5 text-start text-xs text-gray-600 hover:underline"
 								@click="addMeasure"
 							>
 								+ Add

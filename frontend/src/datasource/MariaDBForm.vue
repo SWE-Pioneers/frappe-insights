@@ -100,7 +100,7 @@ const createNewDatabase = async () => {
 <template>
 	<Form ref="form" class="flex-1" v-model="database" :meta="{ fields }"> </Form>
 	<div class="mt-6 flex justify-between pt-2">
-		<div class="ml-auto flex items-center space-x-2">
+		<div class="ms-auto flex items-center space-x-2">
 			<Button
 				variant="outline"
 				:disabled="testConnectionDisabled"

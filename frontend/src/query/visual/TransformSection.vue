@@ -49,7 +49,7 @@ function onSaveTransform(transform) {
 					<template #body>
 						<div
 							v-if="activeTransformIdx === idx"
-							class="ml-2 min-w-[20rem] rounded-lg border border-gray-100 bg-white text-base shadow-xl transition-all"
+							class="ms-2 min-w-[20rem] rounded-lg border border-gray-100 bg-white text-base shadow-xl transition-all"
 						>
 							<TransformEditor
 								:transform="assistedQuery.transforms[activeTransformIdx]"

@@ -124,7 +124,7 @@ const createNewDatabase = async () => {
 	/>
 
 	<div class="mt-6 flex justify-between pt-2">
-		<div class="ml-auto flex items-center space-x-2">
+		<div class="ms-auto flex items-center space-x-2">
 			<Button
 				variant="outline"
 				:disabled="testConnectionDisabled"

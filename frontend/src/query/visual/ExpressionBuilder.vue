@@ -196,7 +196,7 @@ const onGetCodeCompletion = (context) => {
 					>
 						<component
 							:is="item.icon"
-							class="mr-1 h-4 w-4 flex-shrink-0 text-gray-600"
+							class="me-1 h-4 w-4 flex-shrink-0 text-gray-600"
 						/>
 						<div class="flex flex-1 items-center justify-between overflow-hidden">
 							<span class="flex-1 truncate text-sm text-gray-700">

@@ -34,7 +34,7 @@
 					<div
 						v-for="date in week"
 						:key="toValue(date)"
-						class="mr-1 flex h-[30px] w-[30px] cursor-pointer items-center justify-center rounded last:mr-0 hover:bg-blue-50 hover:text-blue-500"
+						class="me-1 flex h-[30px] w-[30px] cursor-pointer items-center justify-center rounded last:me-0 hover:bg-blue-50 hover:text-blue-500"
 						:class="{
 							'text-gray-600': date.getMonth() !== currentMonth - 1,
 							'text-blue-500': toValue(date) === toValue(today),

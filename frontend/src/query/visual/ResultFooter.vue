@@ -9,7 +9,7 @@
 			<span class="tnum">{{ executionTime }}</span>
 			<span class="text-gray-600">seconds</span>
 		</div>
-		<div class="ml-auto flex items-center gap-1">
+		<div class="ms-auto flex items-center gap-1">
 			<Button variant="ghost" icon="download" @click="query.downloadResults"> </Button>
 		</div>
 	</div>

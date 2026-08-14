@@ -24,7 +24,7 @@
 				</div>
 			</template>
 			<template #body>
-				<div class="w-full pr-3 text-base">
+				<div class="w-full pe-3 text-base">
 					<transition
 						enter-active-class="transition duration-100 ease-out"
 						enter-from-class="transform scale-95 opacity-0"

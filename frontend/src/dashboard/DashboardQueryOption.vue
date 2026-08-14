@@ -71,7 +71,7 @@ async function selectQuery() {
 		<template #body>
 			<div v-if="newQuery" class="flex h-[46rem] w-full flex-col justify-end p-4 text-base">
 				<Query :name="newQuery.name" :hideTabs="true" />
-				<div class="ml-auto space-x-2 px-2">
+				<div class="ms-auto space-x-2 px-2">
 					<Button
 						variant="solid"
 						theme="red"

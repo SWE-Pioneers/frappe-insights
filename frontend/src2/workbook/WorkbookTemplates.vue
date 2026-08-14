@@ -142,13 +142,13 @@ function openImported(template: WorkbookTemplate) {
 											<CheckCircle2 class="h-4 w-4" />
 											{{ __('Imported') }}
 										</div>
-										<Button class="ml-auto" @click="openImported(template)">
+										<Button class="ms-auto" @click="openImported(template)">
 											{{ __('Open') }}
 										</Button>
 									</template>
 									<Button
 										v-else
-										class="ml-auto"
+										class="ms-auto"
 										:loading="importing === template.name"
 										:disabled="!!importing"
 										@click="importTemplate(template)"

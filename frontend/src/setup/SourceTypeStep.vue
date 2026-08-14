@@ -72,7 +72,7 @@ function validateAndContinue() {
 				"
 				@click="selectedOption = index"
 			>
-				<div v-if="option.img" class="mr-2 flex w-10 items-center justify-center">
+				<div v-if="option.img" class="me-2 flex w-10 items-center justify-center">
 					<img v-if="option.img === 'SheetIcon.png'" src="../assets/SheetIcon.png" />
 					<img v-if="option.img === 'ERPNextIcon.png'" src="../assets/ERPNextIcon.png" />
 					<img v-if="option.img === 'MariaDBIcon.png'" src="../assets/MariaDBIcon.png" />

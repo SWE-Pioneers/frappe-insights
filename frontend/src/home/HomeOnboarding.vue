@@ -30,7 +30,7 @@ function switchToV3() {
 					update. Switch to v3 now to avoid disruption.
 				</p>
 			</div>
-			<div class="ml-2 flex-shrink-0 self-center">
+			<div class="ms-2 flex-shrink-0 self-center">
 				<Button variant="outline" @click="showDetailsDialog = true">Learn more</Button>
 			</div>
 		</div>

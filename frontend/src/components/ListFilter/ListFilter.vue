@@ -23,7 +23,7 @@
 						class="mb-3 flex items-center justify-between gap-2"
 					>
 						<div class="flex flex-1 items-center gap-2">
-							<div class="w-13 flex-shrink-0 pl-2 text-end text-base text-gray-600">
+							<div class="w-13 flex-shrink-0 ps-2 text-end text-base text-gray-600">
 								{{ i == 0 ? 'Where' : 'And' }}
 							</div>
 							<div id="fieldname" class="!min-w-[140px] flex-1">

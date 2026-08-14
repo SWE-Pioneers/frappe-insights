@@ -35,7 +35,7 @@ const displayedRowCount = computed(() => Math.min(query.MAX_ROWS, queriedRowCoun
 						</div>
 						<Button
 							variant="ghost"
-							class="ml-1"
+							class="ms-1"
 							icon="download"
 							@click="query.downloadResults"
 						>

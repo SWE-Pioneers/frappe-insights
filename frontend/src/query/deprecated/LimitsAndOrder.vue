@@ -11,14 +11,14 @@
 			<span class="font-mono">{{ executionTime }}</span>
 			<span class="text-gray-600">seconds</span>
 		</div>
-		<div class="ml-auto space-x-1">
+		<div class="ms-auto space-x-1">
 			<span>Limit to</span>
 			<input
 				type="text"
 				ref="limitInput"
 				v-model.number="limit"
 				:size="String(limit).length"
-				class="form-input border-gray-400 pr-1 placeholder-gray-500"
+				class="form-input border-gray-400 pe-1 placeholder-gray-500"
 				@keydown.enter.stop="
 					() => {
 						query.setLimit.submit({ limit: parseInt(limit) })

@@ -44,21 +44,21 @@ test('visual_sql', async ({ page }) => {
 		.filter({ hasText: /^Combine$/ })
 		.nth(1)
 		.click()
-	await page.locator('div:nth-child(3) > .ml-2\\.5 > div > div > .contenteditable').click()
+	await page.locator('div:nth-child(3) > .ms-2\\.5 > div > div > .contenteditable').click()
 	await page.getByRole('option', { name: 'Orders' }).locator('div').first().click()
 	await page
-		.locator('div:nth-child(3) > .ml-2\\.5 > div:nth-child(3) > div > div > .contenteditable')
+		.locator('div:nth-child(3) > .ms-2\\.5 > div:nth-child(3) > div > div > .contenteditable')
 		.click()
 	await page.getByRole('option', { name: 'Customers customers' }).click()
 	await page
 		.locator('div')
 		.filter({ hasText: /^Summarise$/ })
 		.click()
-	await page.locator('.ml-2\\.5 > div > div > div > div > div > .contenteditable').click()
+	await page.locator('.ms-2\\.5 > div > div > div > div > div > .contenteditable').click()
 	await page.getByRole('option', { name: 'Sum of' }).click()
-	await page.locator('.ml-2\\.5 > div > div > div > div:nth-child(2) > .flex').click()
+	await page.locator('.ms-2\\.5 > div > div > div > div:nth-child(2) > .flex').click()
 	await page.getByText('Priceprice').nth(1).click()
-	await page.locator('.pl-7 > .group > .ml-2\\.5 > div > div > div > div > .flex').click()
+	await page.locator('.ps-7 > .group > .ms-2\\.5 > div > div > div > div > .flex').click()
 	await page
 		.locator(
 			'div:nth-child(30) > div > .min-w-\\[12rem\\] > .mt-1 > div > div:nth-child(3) > .flex'

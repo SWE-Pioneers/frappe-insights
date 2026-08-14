@@ -54,7 +54,7 @@ $socket.on('insights_demo_setup_progress', (data) => {
 			:class="selectedDataset === index ? 'border-gray-600' : 'hover:border-gray-300'"
 			@click="selectedDataset = index"
 		>
-			<div v-if="dataset.icon" class="mr-3 p-2 text-gray-600">
+			<div v-if="dataset.icon" class="me-3 p-2 text-gray-600">
 				<FeatherIcon :name="dataset.icon" class="h-8 w-8" />
 			</div>
 			<div>

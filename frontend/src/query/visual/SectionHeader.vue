@@ -5,12 +5,12 @@
 			<Tooltip
 				v-if="info"
 				:text="info"
-				bodyClasses="!max-w-[8rem] !text-left ml-1"
+				bodyClasses="!max-w-[8rem] !text-start ms-1"
 				placement="right"
 			>
 				<div class="flex items-baseline">
 					<p class="cursor-pointer font-medium">{{ title }}</p>
-					<span class="ml-1.5 font-mono text-xs text-gray-600"> i </span>
+					<span class="ms-1.5 font-mono text-xs text-gray-600"> i </span>
 				</div>
 			</Tooltip>
 			<p v-else class="font-medium">{{ title }}</p>

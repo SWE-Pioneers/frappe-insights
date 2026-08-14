@@ -25,7 +25,7 @@ watch(
 				ref="limitInput"
 				v-model.number="limit"
 				:size="String(limit).length"
-				class="tnum form-input rounded border border-gray-300 bg-white pr-1.5 text-gray-800 placeholder-gray-500 transition-colors hover:border-gray-400 hover:bg-white"
+				class="tnum form-input rounded border border-gray-300 bg-white pe-1.5 text-gray-800 placeholder-gray-500 transition-colors hover:border-gray-400 hover:bg-white"
 			/>
 		</SectionHeader>
 	</div>

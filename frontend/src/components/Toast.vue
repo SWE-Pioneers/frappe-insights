@@ -2,7 +2,7 @@
 	<div class="m-2 flex transition duration-200 ease-out">
 		<div :class="['w-[22rem] rounded bg-white p-3 shadow-md', variantClasses]">
 			<div class="flex items-start">
-				<div v-if="icon || variantIcon" class="mr-2 pt-1">
+				<div v-if="icon || variantIcon" class="me-2 pt-1">
 					<FeatherIcon
 						:name="icon || variantIcon"
 						:class="['h-4 w-4 rounded-full', variantIconClasses, iconClasses]"
@@ -19,7 +19,7 @@
 						</p>
 					</slot>
 				</div>
-				<div class="ml-auto pl-2">
+				<div class="ms-auto ps-2">
 					<slot name="actions">
 						<!-- <button class="grid h-5 w-5 place-items-center rounded hover:bg-gray-100">
 							<FeatherIcon name="x" class="h-4 w-4 text-gray-700" />

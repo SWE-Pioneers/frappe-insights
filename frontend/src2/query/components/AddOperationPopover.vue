@@ -124,13 +124,13 @@ watch(
 </script>
 
 <template>
-	<Popover placement="left-start" popover-class="!min-w-fit pr-5">
+	<Popover placement="left-start" popover-class="!min-w-fit pe-5">
 		<template #target="{ togglePopover, isOpen }">
 			<div class="group relative flex cursor-pointer items-center gap-2">
 				<Button
 					variant="outline"
 					:label="__('Add Operation')"
-					class="-ml-[14px] !h-6 !gap-1.5 bg-white !px-2 text-p-xs"
+					class="-ms-[14px] !h-6 !gap-1.5 bg-white !px-2 text-p-xs"
 					@click="togglePopover"
 				>
 					<template #prefix>
@@ -164,7 +164,7 @@ watch(
 									class="h-4.5 w-4.5 flex-shrink-0 text-gray-700"
 									stroke-width="1.5"
 								/>
-								<div class="flex flex-1 flex-col text-left">
+								<div class="flex flex-1 flex-col text-start">
 									<p class="truncate text-p-sm">{{ button.label }}</p>
 									<p class="w-40 text-p-xs text-gray-500">
 										{{ button.description }}

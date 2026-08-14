@@ -27,7 +27,7 @@ function toggleFavourite() {
 						{{ dashboard.title }}
 					</div>
 					<span
-						class="ml-1 flex h-5 w-5 flex-shrink-0 cursor-pointer items-center justify-center rounded hover:bg-gray-100"
+						class="ms-1 flex h-5 w-5 flex-shrink-0 cursor-pointer items-center justify-center rounded hover:bg-gray-100"
 						:class="{
 							'text-yellow-500': dashboard.is_favourite,
 							'text-gray-600': !dashboard.is_favourite,
@@ -42,11 +42,11 @@ function toggleFavourite() {
 			<div class="flex w-full items-end justify-between">
 				<div class="flex gap-2">
 					<div class="flex h-6 items-center text-sm text-gray-600">
-						<FeatherIcon name="eye" class="mr-1 h-4 w-4" />
+						<FeatherIcon name="eye" class="me-1 h-4 w-4" />
 						{{ getShortNumber(dashboard.view_count) }}
 					</div>
 					<div class="flex h-6 items-center text-sm text-gray-600">
-						<FeatherIcon name="bar-chart-2" class="mr-1 h-4 w-4" />
+						<FeatherIcon name="bar-chart-2" class="me-1 h-4 w-4" />
 						{{ dashboard.charts.length }}
 					</div>
 				</div>

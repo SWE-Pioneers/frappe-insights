@@ -26,7 +26,7 @@
 						description="Maximum number of rows to be returned by a query. This is to prevent long running queries and memory issues."
 					>
 						<Input type="number" min="0" v-model="configurables.query_result_limit" />
-						<div class="ml-2 text-gray-600">Rows</div>
+						<div class="ms-2 text-gray-600">Rows</div>
 					</Setting>
 
 					<Setting
@@ -34,7 +34,7 @@
 						description="Number of minutes to cache query results. This is to prevent accidental running of the same query multiple times."
 					>
 						<Input type="number" min="0" v-model="configurables.query_result_expiry" />
-						<div class="ml-2 text-gray-600">Minutes</div>
+						<div class="ms-2 text-gray-600">Minutes</div>
 					</Setting>
 
 					<Setting

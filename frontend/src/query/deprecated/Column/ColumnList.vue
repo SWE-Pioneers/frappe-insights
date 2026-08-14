@@ -26,7 +26,7 @@
 					"
 				>
 					<DragHandleIcon
-						class="handle -ml-1 mr-1 h-4 w-4 rotate-90 cursor-grab self-center text-gray-500"
+						class="handle -ms-1 me-1 h-4 w-4 rotate-90 cursor-grab self-center text-gray-500"
 					/>
 					<span
 						class="overflow-hidden text-ellipsis whitespace-nowrap text-base font-medium"
@@ -34,7 +34,7 @@
 						{{ column.label }}
 					</span>
 					<span
-						class="ml-auto mr-1 overflow-hidden text-ellipsis whitespace-nowrap text-gray-700"
+						class="ms-auto me-1 overflow-hidden text-ellipsis whitespace-nowrap text-gray-700"
 					>
 						{{ column.is_expression ? 'Expression' : ellipsis(column.table_label, 12) }}
 					</span>

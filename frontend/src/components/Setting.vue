@@ -6,7 +6,7 @@
 				{{ description }}
 			</span>
 		</div>
-		<div class="flex flex-1 items-center pl-20">
+		<div class="flex flex-1 items-center ps-20">
 			<slot />
 		</div>
 	</div>

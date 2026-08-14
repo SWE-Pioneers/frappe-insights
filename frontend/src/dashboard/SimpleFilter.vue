@@ -197,7 +197,7 @@ function isValueSelected(value) {
 			<template #target="{ togglePopover, isOpen }">
 				<div class="flex h-8 w-full rounded bg-white shadow">
 					<button
-						class="flex flex-1 flex-shrink-0 items-center gap-1.5 overflow-hidden rounded bg-white p-1 pl-3 text-base font-medium leading-5 text-gray-900"
+						class="flex flex-1 flex-shrink-0 items-center gap-1.5 overflow-hidden rounded bg-white p-1 ps-3 text-base font-medium leading-5 text-gray-900"
 						@click="togglePopover"
 					>
 						<span v-if="!filter.column" class="font-normal text-gray-600">
@@ -224,7 +224,7 @@ function isValueSelected(value) {
 							variant="ghost"
 							@click.prevent.stop="resetFilter()"
 						/>
-						<FeatherIcon v-else name="chevron-down" class="mr-2 h-4 w-4" />
+						<FeatherIcon v-else name="chevron-down" class="me-2 h-4 w-4" />
 					</div>
 				</div>
 			</template>
@@ -296,7 +296,7 @@ function isValueSelected(value) {
 										<FeatherIcon
 											v-if="isValueSelected(value.value)"
 											name="check"
-											class="ml-auto h-3.5 w-3.5"
+											class="ms-auto h-3.5 w-3.5"
 										/>
 									</div>
 								</ComboboxOption>
