@@ -8,6 +8,7 @@ app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "hello@frappe.io"
 app_license = "GNU GPLv3"
+required_apps = ["swe_platform"]
 
 # Includes in <head>
 # ------------------
